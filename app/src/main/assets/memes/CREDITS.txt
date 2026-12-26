@@ -1,0 +1,10 @@
+Meme pictures: public-domain paintings from Wikimedia Commons (licence checked 2026-12-02).
+
+scream.jpg: Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg - https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+mona.jpg: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg - https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
+wave.jpg: Tsunami by hokusai 19th century.jpg - https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg
+wanderer.jpg: Caspar David Friedrich - Wanderer above the sea of fog.jpg - https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg
+gothic.jpg: Grant Wood - American Gothic - Google Art Project.jpg - https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg
+pearl.jpg: Meisje met de parel.jpg - https://commons.wikimedia.org/wiki/File:Meisje_met_de_parel.jpg
+diogenes.jpg: Jean-Léon Gérôme - Diogenes - Walters 37131.jpg - https://commons.wikimedia.org/wiki/File:Jean-Léon_Gérôme_-_Diogenes_-_Walters_37131.jpg
+vangogh.jpg: Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg - https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg
